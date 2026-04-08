@@ -1,0 +1,100 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    padding: 20px;
+}
+
+h2 {
+    text-align: center;
+    color: #333;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+    border-color: #007bff;
+    outline: none;
+    background: #f0f8ff;
+}
+
+button {
+    padding: 8px 12px;
+    border: none;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #0056b3;
+}
+
+#agregar {
+    display: block;
+    margin: 20px auto;
+}
+
+ul {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+li {
+    list-style: none;
+    background: white;
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    opacity: 0;
+    transition: all 0.5s ease;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+li.mostrar {
+    opacity: 1;
+}
+
+li button {
+    background: red;
+    padding: 5px 8px;
+}
+
+li button:hover {
+    background: darkred;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}
+
+#resumen {
+    text-align: center;
+    margin-bottom: 20px;
+}
